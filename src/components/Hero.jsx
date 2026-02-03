@@ -19,12 +19,12 @@ const Hero = () => {
                     {portfolioData.bio}
                 </p>
                 <motion.a
-                    href="#work"
+                    href="#about"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     className="inline-block px-8 py-4 bg-gray-900 text-white rounded-2xl hover:bg-gray-800 transition-colors shadow-lg hover:shadow-indigo-500/30 cursor-pointer"
                 >
-                    View My Projects
+                    More About Me
                 </motion.a>
             </motion.div>
 
@@ -50,8 +50,8 @@ const Hero = () => {
                         {/* Overlay Card */}
                         <div className="absolute bottom-6 left-6 right-6 bg-white/80 backdrop-blur-md p-4 rounded-2xl shadow-lg translate-y-2 opacity-90 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
                             <h2 className="font-bold text-gray-900 text-lg mb-1">{portfolioData.name}</h2>
-                            <p className="font-medium text-gray-600 text-sm">Full Stack Developer</p>
-                            <p className="text-xs text-gray-500">Based in India</p>
+                            <p className="font-medium text-gray-600 text-sm">Software Developer</p>
+                            <p className="text-xs text-gray-500">Based in Gujarat</p>
                         </div>
                     </div>
                 </div>

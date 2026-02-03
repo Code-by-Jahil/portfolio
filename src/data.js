@@ -4,32 +4,10 @@ import softcolonLogo from './assets/softcolon_logo.jpg';
 
 export const portfolioData = {
   name: "Jahil Paghadal",
-  role: "Full Stack Developer",
+  role: "Software Developer",
   bio: "I build digital experiences that matter. Obsessed with performance, accessibility, and clean code.",
+  about: "I am a passionate Software Developer with experience in building scalable web applications. My journey started with a curiosity for how things work on the internet, which led me to master technologies like DotNet Core, Angular, React, SQL Server and modern CSS frameworks. I thrive in collaborative environments and enjoy solving complex problems with clean, efficient code.",
   profileImage: profileImg,
-  projects: [
-    {
-      id: 1,
-      title: "Neon Commerce",
-      category: "E-Commerce",
-      description: "A futuristic shopping experience built with Next.js and WebGL.",
-      image: "https://images.unsplash.com/photo-1557821552-17105176b54c?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      id: 2,
-      title: "Task Flow",
-      category: "Productivity",
-      description: "AI-powered project management tool for remote teams.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      id: 3,
-      title: "Zen Notes",
-      category: "Mobile App",
-      description: "Distraction-free writing app with seamless cloud sync.",
-      image: "https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?q=80&w=1000&auto=format&fit=crop"
-    }
-  ],
   experience: [
     {
       id: 1,
