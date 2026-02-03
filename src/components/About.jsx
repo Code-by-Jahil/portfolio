@@ -12,17 +12,17 @@ const About = () => {
                 viewport={{ once: true }}
             >
                 <div className="flex items-center gap-3 mb-6">
-                    <div className="p-3 bg-indigo-100 text-indigo-600 rounded-xl">
+                    <div className="p-3 bg-indigo-100 dark:bg-indigo-900/50 text-indigo-600 dark:text-indigo-300 rounded-xl">
                         <User size={24} />
                     </div>
-                    <h3 className="text-3xl font-bold text-gray-800">About Me</h3>
+                    <h3 className="text-3xl font-bold text-gray-800 dark:text-white">About Me</h3>
                 </div>
 
-                <div className="bg-white/40 backdrop-blur-md border border-white/50 p-8 rounded-[30px] shadow-sm relative overflow-hidden">
-                    <p className="text-gray-700 text-lg leading-relaxed relative z-10">
+                <div className="bg-white/40 dark:bg-white/5 backdrop-blur-md border border-white/50 dark:border-white/10 p-8 rounded-[30px] shadow-sm relative overflow-hidden">
+                    <p className="text-gray-700 dark:text-gray-300 text-lg leading-relaxed relative z-10">
                         {portfolioData.about}
                     </p>
-                    <div className="absolute top-0 right-0 p-10 opacity-5">
+                    <div className="absolute top-0 right-0 p-10 opacity-5 dark:opacity-10 dark:text-white">
                         <Code size={120} />
                     </div>
                 </div>

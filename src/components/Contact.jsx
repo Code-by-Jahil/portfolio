@@ -43,8 +43,8 @@ const Contact = () => {
                 viewport={{ once: true }}
                 className="text-center mb-12"
             >
-                <h2 className="text-4xl font-bold text-gray-800 mb-4">Let's Connect</h2>
-                <p className="text-gray-600">Open for opportunities and collaborations.</p>
+                <h2 className="text-4xl font-bold text-gray-800 dark:text-white mb-4">Let's Connect</h2>
+                <p className="text-gray-600 dark:text-gray-300">Open for opportunities and collaborations.</p>
             </motion.div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -56,14 +56,14 @@ const Contact = () => {
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ delay: index * 0.1 }}
                         whileHover={{ y: -5 }}
-                        className={`bg-white/40 backdrop-blur-md border border-white/50 p-6 rounded-2xl flex flex-col items-center gap-4 shadow-sm hover:shadow-lg transition-all group ${item.color}`}
+                        className={`bg-white/40 dark:bg-white/5 backdrop-blur-md border border-white/50 dark:border-white/10 p-6 rounded-2xl flex flex-col items-center gap-4 shadow-sm hover:shadow-lg transition-all group ${item.color} dark:hover:text-white`}
                     >
-                        <div className="p-4 bg-white/60 rounded-full shadow-inner text-gray-700 group-hover:scale-110 transition-transform">
+                        <div className="p-4 bg-white/60 dark:bg-white/10 rounded-full shadow-inner text-gray-700 dark:text-gray-300 group-hover:scale-110 transition-transform">
                             {item.icon}
                         </div>
                         <div className="text-center">
-                            <h4 className="font-bold text-gray-800">{item.name}</h4>
-                            <p className="text-sm text-gray-500 mt-1">{item.value}</p>
+                            <h4 className="font-bold text-gray-800 dark:text-white">{item.name}</h4>
+                            <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">{item.value}</p>
                         </div>
                     </motion.a>
                 ))}
