@@ -31,7 +31,7 @@ const Hero = () => {
             <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
-                className="relative hidden md:block"
+                className="relative block"
             >
                 <div className="aspect-[4/5] bg-white/20 backdrop-blur-xl border border-white/50 rounded-[40px] shadow-2xl p-4 relative overflow-hidden group">
                     <div className="absolute inset-0 bg-gradient-to-br from-white/40 to-transparent" />
